@@ -38,7 +38,7 @@ Example:
 
 **Find classrooms at a building:**
 
-```GET /buildings/building?building=[bilding name]```
+```GET /buildings/building?building=[building name]```
 
 Example:
 
