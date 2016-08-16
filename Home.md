@@ -56,4 +56,4 @@ Example:
 
 Example:
 
-```GET /classrooms/classroom/?classroom=B-08```
+```GET /classrooms/classroom/?classroom=B-Z08```
