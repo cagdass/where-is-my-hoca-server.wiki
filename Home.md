@@ -32,7 +32,7 @@ Example:
 
 ### Buildings
 
-**Find all buildings:** (*Yeah I know why not /buildings*)
+**Find all buildings:** (*Yeah I know why not /buildings*), should actually be /buildings
 
 ```GET /building```
 
